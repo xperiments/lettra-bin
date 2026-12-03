@@ -19,4 +19,4 @@ Each release also carries SHA-256 checksums for the disk image and the Windows e
 brew install --cask xperiments/tap/lettra
 ```
 
-The cask lives in [xperiments/homebrew-tap](https://github.com/xperiments/homebrew-tap) once it is bootstrapped.
+The cask lives in `xperiments/homebrew-tap` once that tap is bootstrapped.
